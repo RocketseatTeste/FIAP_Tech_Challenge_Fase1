@@ -1,0 +1,27 @@
+[project]
+site_name = "projeto_fiap_tech_challenge_nps_fase1"
+site_url = "https://FIAPCientistasDados.github.io/tech_challenge_nps_fase1/"
+repo_url = "https://github.com/FIAPCientistasDados/tech_challenge_nps_fase1"
+repo_name = "FIAPCientistasDados/tech_challenge_nps_fase1"
+
+nav = [
+  { "Home" = "index.md" },
+  { "Installation" = "installation.md" },
+  { "Usage" = "usage.md" },
+  { "API Reference" = "api.md" },
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
